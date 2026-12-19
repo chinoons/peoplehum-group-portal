@@ -1,0 +1,1 @@
+Avatar photos for the prototype: ritika.jpg, anil.jpg, rahul.jpg, kavya.jpg, meera.jpg, sam.jpg. Square crops work best. Replace any file with your own and the page uses it. If a file is missing the page shows an illustrated portrait instead.
